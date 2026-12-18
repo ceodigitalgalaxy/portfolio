@@ -549,6 +549,7 @@ body {
 .reels__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--color-border); }
 .reels__title { font-size: 16px; font-weight: 500; }
 .reels__link { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-secondary); transition: color 200ms var(--ease); }
+.reels__links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2) var(--space-4); }
 .reels__link svg { width: 16px; height: 16px; }
 .reels__link:hover { color: var(--color-text); }
 .reel-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: var(--space-8); margin-top: var(--space-8); }
@@ -695,6 +696,7 @@ body {
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); margin-top: var(--space-7); }
 .gallery--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gallery--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.gallery--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .gallery .full { grid-column: 1 / -1; }
 .detail__head + .gallery { margin-top: var(--space-8); }
 .shot {
@@ -713,6 +715,7 @@ body {
 .clip video { width: 100%; aspect-ratio: 9 / 16; height: auto; object-fit: cover; border-radius: var(--border-radius); background: #000; }
 .clip figcaption { padding-top: var(--space-3); color: var(--color-muted); }
 .clip figcaption b { display: block; color: var(--color-text); font-weight: 600; }
+.clip figcaption i { display: block; font-style: normal; font-size: 12px; color: var(--color-secondary); }
 .caption { margin-top: var(--space-3); color: var(--color-subtle); }
 .modules { margin-top: var(--space-5); color: var(--color-muted); }
 .modules b { color: var(--color-text); font-weight: 600; }

@@ -6,6 +6,7 @@
 @media (max-width: 1024px) {
   .hero__title { font-size: 80px; }
   .gallery--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery--five { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .detail__head { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
   .detail__title { font-size: 56px; }
   .work-head__title { font-size: 56px; }
@@ -44,7 +45,8 @@
   .reel-row__title { font-size: 32px; }
   .work-head__title { font-size: 40px; }
   .steps { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
-  .gallery--three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery--three,
+  .gallery--five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .more a { grid-template-columns: minmax(0, 1fr) auto; }
   .more .d { grid-column: 1 / -1; grid-row: 2; }
   .detail__title { font-size: 40px; }
@@ -82,6 +84,7 @@
   .gallery,
   .gallery--three,
   .gallery--four { grid-template-columns: minmax(0, 1fr); }
+  .gallery.gallery--five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
   .detail__title { font-size: 32px; }
   .work-head__title { font-size: 32px; }
   .figures { grid-template-columns: minmax(0, 1fr); }
